@@ -35,3 +35,6 @@ delete from Products where price < 1000000;
 
 Select * from Products;
 Select product_name,product_id from Products where stock > 15;
+Select product_name,product_id from Products where 1000000 < price < 25000000;
+Select * from Products where product_name <> 'iPhone 15' and stock > 0;
+Select * from Products where category_id <> 1 and price > 500000;
